@@ -1,2 +1,2 @@
-Author: Akash Lal,
-Email: akashlal139@gmail.com
+**Author:** _Akash Lal_,
+**Email:** _akashlal139@gmail.com_
